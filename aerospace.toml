@@ -12,8 +12,8 @@ after-login-command = []
 # pushed over a socket (patches/bar-state.patch): no hooks for it here.
 after-startup-command = []
 
-# Start AeroSpace at login
-start-at-login = true
+# Start AeroSpace at login (disabled: switched to yabai + vsnd-wm)
+start-at-login = false
 # i3 doesn't have "normalizations" feature that why we disable them here.
 # But the feature is very helpful.
 # Normalizations eliminate all sorts of weird tree configurations that don't make sense.
